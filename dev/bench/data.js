@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796535081482,
+  "lastUpdate": 1797161018462,
   "repoUrl": "https://github.com/Atharva0177/Solar-Energy-Prediction",
   "entries": {
     "Benchmark": [
@@ -1012,6 +1012,56 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.0010581124364534616",
             "extra": "mean: 10.501745294114325 msec\nrounds: 85"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Atharva_177",
+            "username": "Atharva0177",
+            "email": "mandavkaratharva@gmail.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "613686763fc35a486be92bec5b662bc674979eef",
+          "message": "Create LICENSE",
+          "timestamp": "2026-09-08T06:03:51Z",
+          "url": "https://github.com/Atharva0177/Solar-Energy-Prediction/commit/613686763fc35a486be92bec5b662bc674979eef"
+        },
+        "date": 1797161017786,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "tests/test_benchmarks.py::test_benchmark_xgboost_single_step",
+            "value": 735.847840048126,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00010140905598645259",
+            "extra": "mean: 1.3589766057268005 msec\nrounds: 454"
+          },
+          {
+            "name": "tests/test_benchmarks.py::test_benchmark_api_forecast_xgboost",
+            "value": 24.79778542550717,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00101665637740082",
+            "extra": "mean: 40.326181666665825 msec\nrounds: 18"
+          },
+          {
+            "name": "tests/test_benchmarks.py::test_benchmark_api_forecast_lstm",
+            "value": 45.929756436831724,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000994366227676286",
+            "extra": "mean: 21.77237759523771 msec\nrounds: 42"
+          },
+          {
+            "name": "tests/test_benchmarks.py::test_benchmark_api_history",
+            "value": 138.17549398264336,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00005862037704271546",
+            "extra": "mean: 7.237173330645831 msec\nrounds: 124"
           }
         ]
       }
